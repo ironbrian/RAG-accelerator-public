@@ -39,4 +39,4 @@ Developed by Brian White, a Data & AI leader and hands-on engineer with experien
 Usage and licensing
 Refer to the repository contents for any examples or documentation that have been made available. No permission to reuse, redistribute or commercialise proprietary components is implied. If there is no LICENSE file, the repository is not offered under an open-source licence.
 
-For collaboration, demonstrations or commercial enquiries, please connect via LinkedIn.
+For collaboration, demonstrations or commercial enquiries, please connect via https://www.linkedin.com/company/daitagod.
